@@ -27,6 +27,8 @@
 ## 安装
 
 **要求**：DSH `0.2.2-rc.5` 或更高（依赖 Agent preset / subagent 能力）。
+
+ 具体见INSTALL.md
  
   (暂时没有上传到npm，不能在DSH中直接输入包名安装)
 
