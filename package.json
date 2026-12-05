@@ -1,0 +1,12 @@
+{
+  "name": "@local/dsh-chief-mode",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Tiered leadership mode: a decision-only chief preset plus a low-effort executor preset for long, multi-front tasks.",
+  "type": "module",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
